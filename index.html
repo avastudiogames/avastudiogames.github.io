@@ -3,34 +3,341 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ava Studio Games</title>
-  <meta name="description" content="Ava Studio Games makes free-to-play mobile games.">
+  <title>Ava Games Studio · Makers of Ava Slots</title>
+  <meta name="description" content="Ava Games Studio is an independent mobile game studio and the maker of Ava Slots, a free-to-play social casino game.">
+  <meta name="theme-color" content="#14072f">
+  <meta property="og:title" content="Ava Games Studio">
+  <meta property="og:description" content="Bright, joyful slot games for your phone. Makers of Ava Slots.">
+  <meta property="og:image" content="https://avagamesstudio.com/img/ava-slots-icon.jpg">
+  <meta property="og:url" content="https://avagamesstudio.com/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/Montserrat-wght.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-  <main>
-    <header>
-      <h1>Ava Studio Games</h1>
-      <p class="muted">Free-to-play mobile games.</p>
-    </header>
+<body class="home">
+  <div class="sky" aria-hidden="true"></div>
 
-    <h2>Our games</h2>
-    <div class="card">
-      <strong>Ava Slots</strong>
-      <p class="muted">A social casino slots game with several themed machines. Played with virtual
-        coins only. There is no real-money gambling, and coins cannot be cashed out.</p>
+  <nav class="topbar" aria-label="Main">
+    <div class="wrap topbar-in">
+      <a class="brand" href="index.html"><img src="favicon.png" alt="" width="32" height="32"><span>Ava Games Studio</span></a>
+      <div class="links">
+        <a href="index.html#games">Games</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#support">Support</a>
+      </div>
     </div>
+  </nav>
 
-    <h2>Support</h2>
-    <p>Questions, problems or feedback? Email us at
-      <a href="mailto:avastudiosupport@gmail.com">avastudiosupport@gmail.com</a>.
-      Please include your Player ID, shown in the game's Settings screen.</p>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Independent mobile game studio</p>
+        <h1>Games that feel like <span class="gold">a celebration.</span></h1>
+        <p class="lead">We make bright, friendly slot games for your phone, full of colourful machines,
+          surprise bonuses and showers of coins. Our first game is <strong>Ava Slots</strong>.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#games">Meet the machines</a>
+          <a class="btn btn-ghost" href="#support">Get support</a>
+        </div>
+        <div class="stores">
+          <span class="store-pill"><span class="dot"></span>Coming soon to Google Play</span>
+          <span class="store-pill"><span class="dot"></span>Coming soon to the App Store</span>
+        </div>
+      </div>
 
-    <footer>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-      <span>&copy; 2026 Ava Studio Games</span>
-    </footer>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="rays"></div>
+        <div class="icon-tilt" id="tilt">
+          <img class="app-icon" src="img/ava-slots-icon.jpg" alt="" width="640" height="640">
+          <span class="shine"></span>
+        </div>
+        <img class="coin c1" src="img/coin.png" alt="">
+        <img class="coin c2" src="img/coin.png" alt="">
+        <img class="coin c3" src="img/coin.png" alt="">
+        <img class="coin c4" src="img/coin.png" alt="">
+        <img class="coin c5" src="img/coin.png" alt="">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="band features">
+      <div class="wrap feature-grid">
+        <div class="feature reveal"><b>5</b><span>slot machines</span></div>
+        <div class="feature reveal"><b>3</b><span>mini games</span></div>
+        <div class="feature reveal"><b>Daily</b><span>bonuses and free coins</span></div>
+        <div class="feature reveal"><b>100%</b><span>free to play</span></div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Ava Slots</p>
+          <h2>Five machines, five worlds</h2>
+          <p class="muted">Every machine has its own look, music, bonus and colour, all on one coin balance.</p>
+        </div>
+
+        <div class="cards">
+          <article class="game reveal">
+            <div class="game-card" data-game="lucky-fruits">
+              <img class="layer" src="img/cards/lucky-fruits/lucky_fruits_thumbnail_bg.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:100.00%;--d:0.00s" loading="lazy">
+              <img class="layer" src="img/cards/lucky-fruits/lucky_fruits_thumbnail_glow.png" alt="" style="left:2.63%;bottom:18.42%;width:94.74%;height:94.74%;--d:0.37s" loading="lazy">
+              <img class="layer bob" src="img/cards/lucky-fruits/grape_icon.png" alt="" style="left:5.26%;bottom:45.26%;width:32.63%;height:42.11%;--d:0.74s" loading="lazy">
+              <img class="layer bob" src="img/cards/lucky-fruits/pear_icon.png" alt="" style="left:63.42%;bottom:44.54%;width:31.05%;height:40.39%;--d:1.11s" loading="lazy">
+              <img class="layer main-sprite" src="img/cards/lucky-fruits/apple_icon.png" alt="" style="left:27.63%;bottom:46.58%;width:44.74%;height:44.74%;--d:1.48s" loading="lazy">
+              <img class="layer bob" src="img/cards/lucky-fruits/lucky_fruits_thumbnail_clover.png" alt="" style="left:79.21%;bottom:37.07%;width:15.26%;height:17.45%;--tf:rotate(12.0deg);--d:1.85s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/lucky-fruits/juicy_coins_thumbnail_sparkle.png" alt="" style="left:30.53%;bottom:88.82%;width:6.32%;height:6.58%;--d:0.02s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/lucky-fruits/juicy_coins_thumbnail_sparkle.png" alt="" style="left:7.11%;bottom:81.18%;width:4.74%;height:5.00%;--d:0.39s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/lucky-fruits/juicy_coins_thumbnail_sparkle.png" alt="" style="left:65.26%;bottom:88.29%;width:5.26%;height:5.53%;--d:0.76s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/lucky-fruits/juicy_coins_thumbnail_sparkle.png" alt="" style="left:91.58%;bottom:59.34%;width:5.26%;height:5.53%;--d:1.13s" loading="lazy">
+              <img class="layer logo" src="img/cards/lucky-fruits/lucky_fruits_thumbnail_logo.png" alt="" style="left:5.26%;bottom:1.80%;width:89.47%;height:44.82%;--d:1.50s" loading="lazy">
+            </div>
+            <h3>Lucky Fruits</h3>
+            <p>A sunny orchard on a 6&times;5 board. Its wild spreads to the whole 3&times;3 block around it,
+              and free spins bring even more wilds.</p>
+          </article>
+          <article class="game reveal">
+            <div class="game-card" data-game="sweet-dreams">
+              <img class="layer" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_bg.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:100.00%;--d:0.00s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_star.png" alt="" style="left:7.11%;bottom:87.37%;width:6.84%;height:6.84%;--d:0.37s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_star.png" alt="" style="left:36.58%;bottom:90.79%;width:5.79%;height:5.79%;--d:0.74s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_star.png" alt="" style="left:88.68%;bottom:71.32%;width:5.79%;height:5.79%;--d:1.11s" loading="lazy">
+              <img class="layer" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_glow.png" alt="" style="left:11.84%;bottom:22.89%;width:76.32%;height:76.32%;--d:1.48s" loading="lazy">
+              <img class="layer main-sprite" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_jar.png" alt="" style="left:23.16%;bottom:31.58%;width:53.68%;height:54.74%;--d:1.85s" loading="lazy">
+              <img class="layer" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_clouds.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:53.95%;--d:0.02s" loading="lazy">
+              <img class="layer bob" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_heart.png" alt="" style="left:6.84%;bottom:53.95%;width:18.95%;height:16.32%;--tf:rotate(-12.0deg);--d:0.39s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_candy_star.png" alt="" style="left:76.05%;bottom:59.47%;width:14.21%;height:13.68%;--tf:rotate(-10.0deg);--d:0.76s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_candy_star.png" alt="" style="left:15.00%;bottom:74.74%;width:12.11%;height:11.58%;--tf:rotate(8.0deg);--d:1.13s" loading="lazy">
+              <img class="layer bob" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_heart.png" alt="" style="left:80.53%;bottom:43.03%;width:13.68%;height:11.84%;--tf:rotate(10.0deg);--d:1.50s" loading="lazy">
+              <img class="layer logo" src="img/cards/sweet-dreams/sweet_dreams_thumbnail_logo_v2.png" alt="" style="left:9.21%;bottom:0.66%;width:81.58%;height:41.84%;--d:1.87s" loading="lazy">
+            </div>
+            <h3>Sweet Dreams</h3>
+            <p>An 8&times;8 candy board. Clusters pop, sweets tumble down and multipliers grow
+              wherever the wins land.</p>
+          </article>
+          <article class="game reveal">
+            <div class="game-card" data-game="sticky-panda">
+              <img class="layer" src="img/cards/sticky-panda/sticky_panda_thumbnail_bg.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:100.00%;--d:0.00s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sticky-panda/sticky_panda_thumbnail_firefly.png" alt="" style="left:5.00%;bottom:45.00%;width:13.16%;height:13.16%;--d:0.37s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sticky-panda/sticky_panda_thumbnail_firefly.png" alt="" style="left:27.11%;bottom:87.63%;width:8.95%;height:8.95%;--d:0.74s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/sticky-panda/sticky_panda_thumbnail_firefly.png" alt="" style="left:88.68%;bottom:63.95%;width:10.00%;height:10.00%;--d:1.11s" loading="lazy">
+              <img class="layer bob" src="img/cards/sticky-panda/sticky_panda_thumbnail_lantern.png" alt="" style="left:4.47%;bottom:60.26%;width:21.58%;height:31.05%;--d:1.48s" loading="lazy">
+              <img class="layer bob" src="img/cards/sticky-panda/sticky_panda_thumbnail_coin.png" alt="" style="left:76.58%;bottom:39.34%;width:19.47%;height:24.47%;--d:1.85s" loading="lazy">
+              <img class="layer main-sprite" src="img/cards/sticky-panda/sticky_panda_thumbnail_panda.png" alt="" style="left:19.74%;bottom:27.89%;width:60.53%;height:68.42%;--d:0.02s" loading="lazy">
+              <img class="layer" src="img/cards/sticky-panda/sticky_panda_thumbnail_leaves.png" alt="" style="left:3.95%;bottom:24.61%;width:92.11%;height:29.74%;--d:0.39s" loading="lazy">
+              <img class="layer logo" src="img/cards/sticky-panda/sticky_panda_thumbnail_logo.png" alt="" style="left:5.26%;bottom:-0.39%;width:89.47%;height:42.89%;--d:0.76s" loading="lazy">
+            </div>
+            <h3>Sticky Panda</h3>
+            <p>A lantern-lit bamboo forest with multiplier wilds up to &times;5. In free spins, every
+              wild sticks until the very end.</p>
+          </article>
+          <article class="game reveal">
+            <div class="game-card" data-game="reef-riches">
+              <img class="layer" src="img/cards/reef-riches/reef_riches_thumbnail_bg.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:100.00%;--d:0.00s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/reef-riches/reef_riches_thumbnail_bubble.png" alt="" style="left:25.00%;bottom:87.11%;width:6.84%;height:6.84%;--d:0.37s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/reef-riches/reef_riches_thumbnail_bubble.png" alt="" style="left:5.53%;bottom:42.89%;width:7.89%;height:7.89%;--d:0.74s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/reef-riches/reef_riches_thumbnail_bubble.png" alt="" style="left:71.05%;bottom:84.21%;width:5.26%;height:5.26%;--d:1.11s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/reef-riches/reef_riches_thumbnail_bubble.png" alt="" style="left:89.74%;bottom:36.58%;width:5.79%;height:5.79%;--d:1.48s" loading="lazy">
+              <img class="layer bob" src="img/cards/reef-riches/reef_riches_thumbnail_fish.png" alt="" style="left:4.21%;bottom:57.37%;width:25.26%;height:23.16%;--d:1.85s" loading="lazy">
+              <img class="layer main-sprite" src="img/cards/reef-riches/reef_riches_thumbnail_chest.png" alt="" style="left:15.53%;bottom:40.39%;width:68.95%;height:43.42%;--d:0.02s" loading="lazy">
+              <img class="layer bob" src="img/cards/reef-riches/reef_riches_thumbnail_pearl.png" alt="" style="left:72.63%;bottom:48.82%;width:23.16%;height:20.26%;--d:0.39s" loading="lazy">
+              <img class="layer" src="img/cards/reef-riches/reef_riches_thumbnail_reef.png" alt="" style="left:1.32%;bottom:30.00%;width:97.37%;height:28.42%;--d:0.76s" loading="lazy">
+              <img class="layer logo" src="img/cards/reef-riches/reef_riches_thumbnail_logo.png" alt="" style="left:5.26%;bottom:-0.66%;width:89.47%;height:45.53%;--d:1.13s" loading="lazy">
+            </div>
+            <h3>Reef Riches</h3>
+            <p>Twenty-five lines under the sea, a glowing pearl wild and a treasure chest that opens
+              free spins.</p>
+          </article>
+          <article class="game reveal">
+            <div class="game-card" data-game="juicy-coins">
+              <img class="layer" src="img/cards/juicy-coins/juicy_coins_thumbnail_bg.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:100.00%;--d:0.00s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/juicy-coins/juicy_coins_thumbnail_sparkle.png" alt="" style="left:4.47%;bottom:50.00%;width:12.11%;height:12.63%;--d:0.37s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/juicy-coins/juicy_coins_thumbnail_sparkle.png" alt="" style="left:85.26%;bottom:44.61%;width:10.53%;height:10.79%;--d:0.74s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/juicy-coins/juicy_coins_thumbnail_sparkle.png" alt="" style="left:45.53%;bottom:46.97%;width:8.95%;height:9.21%;--d:1.11s" loading="lazy">
+              <img class="layer bob" src="img/cards/juicy-coins/cherry.png" alt="" style="left:3.42%;bottom:32.76%;width:17.37%;height:16.58%;--d:1.48s" loading="lazy">
+              <img class="layer bob" src="img/cards/juicy-coins/lemon.png" alt="" style="left:80.79%;bottom:30.66%;width:15.26%;height:15.53%;--d:1.85s" loading="lazy">
+              <img class="layer" src="img/cards/juicy-coins/juicy_coins_thumbnail_pile.png" alt="" style="left:5.26%;bottom:11.84%;width:89.47%;height:42.63%;--d:0.02s" loading="lazy">
+              <img class="layer bob" src="img/cards/juicy-coins/coin.png" alt="" style="left:72.37%;bottom:43.95%;width:13.16%;height:13.16%;--d:0.39s" loading="lazy">
+              <img class="layer" src="img/cards/juicy-coins/juicy_coins_thumbnail_splash.png" alt="" style="left:5.26%;bottom:-2.89%;width:89.47%;height:30.00%;--d:0.76s" loading="lazy">
+              <img class="layer logo" src="img/cards/juicy-coins/juicy_coins_thumbnail_logo.png" alt="" style="left:3.95%;bottom:50.66%;width:92.11%;height:49.21%;--d:1.13s" loading="lazy">
+            </div>
+            <h3>Juicy Coins</h3>
+            <p>A classic 3&times;3 fruit machine. Fill the vault with three coins to start a respin bonus
+              that collects every coin on screen.</p>
+          </article>
+          <article class="game reveal">
+            <div class="game-card" data-game="bomb-or-gold">
+              <img class="layer" src="img/cards/bomb-or-gold/bomb_or_gold_thumbnail_bg.png" alt="" style="left:0.00%;bottom:0.00%;width:100.00%;height:100.00%;--d:0.00s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/bomb-or-gold/juicy_coins_thumbnail_sparkle.png" alt="" style="left:5.53%;bottom:50.00%;width:12.11%;height:12.63%;--d:0.37s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/bomb-or-gold/juicy_coins_thumbnail_sparkle.png" alt="" style="left:86.84%;bottom:56.71%;width:10.53%;height:10.79%;--d:0.74s" loading="lazy">
+              <img class="layer twinkle" src="img/cards/bomb-or-gold/juicy_coins_thumbnail_sparkle.png" alt="" style="left:11.84%;bottom:26.45%;width:8.95%;height:9.21%;--d:1.11s" loading="lazy">
+              <img class="layer bob" src="img/cards/bomb-or-gold/bomb_or_gold_thumbnail_bomb.png" alt="" style="left:62.89%;bottom:21.97%;width:32.11%;height:33.95%;--d:1.48s" loading="lazy">
+              <img class="layer main-sprite" src="img/cards/bomb-or-gold/bomb_or_gold_thumbnail_chest.png" alt="" style="left:14.74%;bottom:7.76%;width:55.79%;height:52.89%;--d:1.85s" loading="lazy">
+              <img class="layer bob" src="img/cards/bomb-or-gold/bomb_or_gold_thumbnail_coins.png" alt="" style="left:5.26%;bottom:-0.79%;width:89.47%;height:24.74%;--d:0.02s" loading="lazy">
+              <img class="layer logo" src="img/cards/bomb-or-gold/bomb_or_gold_thumbnail_logo.png" alt="" style="left:10.53%;bottom:57.11%;width:78.95%;height:39.47%;--d:0.39s" loading="lazy">
+            </div>
+            <h3>Bomb or Gold</h3>
+            <p>A mini game of nerve: open boxes, find gold and collect before you hit a bomb. Wheel of
+              Treats and Sugar Rocket are waiting in the lobby too.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section make-my-slot">
+      <div class="wrap mms reveal">
+        <div class="mms-copy">
+          <p class="eyebrow">Only in Ava Slots</p>
+          <h2>Dream up your own slot</h2>
+          <p>Tap <strong>MAKE MY SLOT</strong> in the lobby and tell us about the machine you have always
+            wanted: its name, its theme, its colours. Our studio designs it and brings it to life.</p>
+        </div>
+        <div class="mms-stage" aria-hidden="true">
+          <img class="prop p-palette" src="img/mms/palette.png" alt="">
+          <img class="prop p-brush" src="img/mms/brush.png" alt="">
+          <img class="prop p-coin" src="img/mms/coin.png" alt="">
+          <div class="mms-machine">
+            <img class="mms-body" src="img/mms/custom_promo_machine.png" alt="">
+            <div class="mms-paint"></div>
+            <div class="mms-reels">
+              <div class="mms-reel"><div class="mms-strip"><img src="img/mms/seven.png" alt=""><img src="img/mms/cherry.png" alt=""><img src="img/mms/star.png" alt=""><img src="img/mms/seven.png" alt=""><img src="img/mms/cherry.png" alt=""><img src="img/mms/star.png" alt=""><img src="img/mms/seven.png" alt=""></div></div>
+              <div class="mms-reel"><div class="mms-strip"><img src="img/mms/cherry.png" alt=""><img src="img/mms/star.png" alt=""><img src="img/mms/seven.png" alt=""><img src="img/mms/cherry.png" alt=""><img src="img/mms/star.png" alt=""><img src="img/mms/seven.png" alt=""><img src="img/mms/cherry.png" alt=""></div></div>
+              <div class="mms-reel"><div class="mms-strip"><img src="img/mms/star.png" alt=""><img src="img/mms/seven.png" alt=""><img src="img/mms/cherry.png" alt=""><img src="img/mms/star.png" alt=""><img src="img/mms/seven.png" alt=""><img src="img/mms/cherry.png" alt=""><img src="img/mms/star.png" alt=""></div></div>
+            </div>
+            <div class="mms-marquee">YOUR SLOT</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">On the drawing board</p>
+          <h2>Coming soon</h2>
+        </div>
+        <div class="cards soon">
+          <article class="game locked reveal">
+            <div class="game-card"><img class="layer" src="img/powerful-dice.png" alt="Powerful Dice artwork" loading="lazy"><img class="lock" src="img/lock.png" alt=""></div>
+            <h3>Powerful Dice</h3>
+          </article>
+          <article class="game locked reveal">
+            <div class="game-card"><img class="layer" src="img/king-avash.png" alt="King Avash artwork" loading="lazy"><img class="lock" src="img/lock.png" alt=""></div>
+            <h3>King Avash</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap about reveal">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>A small studio with big, shiny ideas</h2>
+        </div>
+        <div>
+          <p>Ava Games Studio is an independent game studio. We design our
+            machines ourselves, from the first sketch to the last spinning coin, and we keep adding new
+            ones.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="play-safe reveal">
+          <span class="badge-18">18+</span>
+          <p><strong>Play for fun.</strong> Ava Slots is for adults and for entertainment only. It uses
+            virtual coins that have no cash value and can never be cashed out, and it offers no real-money
+            gambling or prizes. Practice or success at social casino games does not imply future success
+            at real-money gambling.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Support</p>
+          <h2>We're here to help</h2>
+          <p class="muted">Questions, problems or ideas? Write to us and a real person will answer.</p>
+        </div>
+
+        <div class="support-grid">
+          <a class="contact-card reveal" href="mailto:support@avagamesstudio.com">
+            <span class="contact-label">Email us</span>
+            <span class="contact-mail">support@<wbr>avagamesstudio.com</span>
+            <span class="muted">Please include your Player ID. You'll find it in the game's Settings screen.</span>
+          </a>
+
+          <div class="faq reveal">
+            <details>
+              <summary>How do I keep my coins if I change phones?</summary>
+              <p>Connect your Google account (or Apple, on iPhone) in the game's Settings screen. Your coins
+                and progress are saved to that account and come back when you sign in on the new phone.</p>
+            </details>
+            <details>
+              <summary>A purchase didn't arrive. What should I do?</summary>
+              <p>Restart the game first: purchases that were interrupted are delivered at the next launch.
+                If the coins still haven't arrived, email us with your Player ID and the order number from
+                your store receipt.</p>
+            </details>
+            <details>
+              <summary>How do I delete my account?</summary>
+              <p>Open Settings in the game and tap <strong>Delete account</strong>. This removes your game
+                record. You can also email us and we'll do it for you. See the
+                <a href="privacy.html#deletion">Privacy Policy</a> for details.</p>
+            </details>
+            <details>
+              <summary>Can I win real money?</summary>
+              <p>No. Coins are only for playing. They have no cash value, can't be cashed out and can't be
+                exchanged for anything outside the game.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <a class="brand" href="index.html"><img src="favicon.png" alt="" width="32" height="32"><span>Ava Games Studio</span></a>
+        <p class="muted">Ava Games Studio LLC</p>
+      </div>
+      <div class="foot-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:support@avagamesstudio.com">support@avagamesstudio.com</a>
+      </div>
+      <p class="foot-copy muted">&copy; 2026 Ava Games Studio LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var io = 'IntersectionObserver' in window && new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      document.querySelectorAll('.reveal').forEach(function (el, i) {
+        el.style.setProperty('--i', i % 6);
+        io ? io.observe(el) : el.classList.add('in');
+      });
+      var t = document.getElementById('tilt');
+      if (t && window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+        var art = t.parentNode;
+        art.addEventListener('pointermove', function (e) {
+          var r = art.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+          t.style.transform = 'rotateY(' + (x * 18) + 'deg) rotateX(' + (-y * 18) + 'deg)';
+          t.style.setProperty('--sx', (x * 100 + 50) + '%');
+        });
+        art.addEventListener('pointerleave', function () { t.style.transform = ''; });
+      }
+    })();
+  </script>
 </body>
 </html>
